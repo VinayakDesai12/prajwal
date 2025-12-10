@@ -1,0 +1,24 @@
+Basic, clean styles for form + result display */
+*{box-sizing:border-box;font-family:Inter,system-ui,Segoe UI,Roboto,Arial,sans-serif}
+body{background:#f4f7fb;padding:30px;color:#1f2937}
+.container{max-width:780px;margin:0 auto;background:#fff;padding:26px;border-radius:12px;box-shadow:0 6px 20px rgba(31,41,55,.06)}
+h1{margin:0 0 18px;font-size:22px}
+.row{margin-bottom:12px}
+label{display:block;margin-bottom:6px;font-weight:600;font-size:14px}
+input[type=text],input[type=email],input[type=tel],input[type=date],select,textarea{width:100%;padding:10px;border:1px solid #d1d5db;border-radius:8px;font-size:14px}
+.two-col{display:flex;gap:12px}
+.two-col > div{flex:1}
+.actions{text-align:right}
+button{background:#0b74ff;color:#fff;padding:10px 16px;border-radius:10px;border:0;font-weight:700;cursor:pointer}
+button:active{transform:translateY(1px)}
+.hidden{display:none}
+
+/* Result card styling used by submit.php */
+.result-card{padding:18px;border-radius:10px;border:1px solid #e6eefc;background:linear-gradient(180deg,#ffffff, #f9fbff)}
+.result-card h2{margin-top:0}
+.result-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.result-row{padding:8px;border-radius:8px;background:#fff;border:1px solid #eef2ff}
+.result-label{font-weight:700;font-size:13px;color:#0f172a}
+.result-value{margin-top:6px;color:#374151}
+
+@media(max-width:600px){.two-col{flex-direction:column}.result-grid{grid-template-columns:1fr}}
